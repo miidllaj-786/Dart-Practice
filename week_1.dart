@@ -3,6 +3,8 @@ void main() {
   sum();
   multiplicationTable();
   countOddNumbers();
+  printSquare();
+  findLargest();
 }
 
 void oddoreven() {
@@ -35,4 +37,23 @@ void countOddNumbers() {
     }
   }
   print(count);
+}
+
+void printSquare() {
+  int square = 0;
+  for (int i = 1; i <= 10; i++) {
+    square = i * i;
+    print("${i} Square = ${square}");
+  }
+}
+
+void findLargest() {
+  List<int> numbers = [12, 45, 7, 89, 23, 56];
+  int largest = numbers[0];
+  for (int num in numbers) {
+    if (num > largest) {
+      largest = num;
+    }
+  }
+  print(largest);
 }
