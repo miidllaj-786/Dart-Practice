@@ -5,6 +5,8 @@ void main() {
   countOddNumbers();
   printSquare();
   findLargest();
+  sumOfList();
+  countPositive();
 }
 
 void oddoreven() {
@@ -20,7 +22,7 @@ void sum() {
   for (int i = 1; i <= 10; i++) {
     sum = sum + i;
   }
-  print(sum);
+  print("sum of 1-10 = ${sum}");
 }
 
 void multiplicationTable() {
@@ -36,7 +38,7 @@ void countOddNumbers() {
       count++;
     }
   }
-  print(count);
+  print("count odd numbers - ${count}");
 }
 
 void printSquare() {
@@ -55,5 +57,25 @@ void findLargest() {
       largest = num;
     }
   }
-  print(largest);
+  print("largest of list = ${largest}");
+}
+
+void sumOfList() {
+  List<int> numbers = [10, 20, 30, 40, 50];
+  int sum = 0;
+  for (int num in numbers) {
+    sum += num;
+  }
+  print("sum of list ${sum}");
+}
+
+void countPositive() {
+  List<int> numbers = [-5, 10, -2, 25, 0, 15, -8, 30];
+  int count = 0;
+  for (int num in numbers) {
+    if (num > 0) {
+      count++;
+    }
+  }
+  print("total postive numbers = ${count}");
 }
