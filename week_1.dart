@@ -7,6 +7,8 @@ void main() {
   findLargest();
   sumOfList();
   countPositive();
+  findSmallest();
+  countEvenNumbers();
 }
 
 void oddoreven() {
@@ -78,4 +80,26 @@ void countPositive() {
     }
   }
   print("total postive numbers = ${count}");
+}
+
+void findSmallest() {
+  List<int> numbers = [35, 12, 78, 5, 44, 9];
+  int smallest = numbers[0];
+  for (int num in numbers) {
+    if (num < smallest) {
+      smallest = num;
+    }
+  }
+  print("Smallest of list = ${smallest}");
+}
+
+void countEvenNumbers() {
+  List<int> numbers = [12, 7, 24, 9, 15, 30, 8, 11];
+  int count = 0;
+  for (int num in numbers) {
+    if (num % 2 == 0) {
+      count++;
+    }
+  }
+  print("Total even Numbers = ${count}");
 }
