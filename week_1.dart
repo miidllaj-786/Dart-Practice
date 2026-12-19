@@ -9,6 +9,8 @@ void main() {
   countPositive();
   findSmallest();
   countEvenNumbers();
+  sumEvenNumbers();
+  countNegativeNumbers();
 }
 
 void oddoreven() {
@@ -102,4 +104,26 @@ void countEvenNumbers() {
     }
   }
   print("Total even Numbers = ${count}");
+}
+
+void sumEvenNumbers() {
+  List<int> numbers = [3, 8, 12, 5, 7, 20];
+  int sum = 0;
+  for (int num in numbers) {
+    if (num % 2 == 0) {
+      sum += num;
+    }
+  }
+  print("Sum of Even Numbers = ${sum}");
+}
+
+void countNegativeNumbers() {
+  List<int> numbers = [-4, 7, -12, 0, 9, -3, 6];
+  int count = 0;
+  for (int num in numbers) {
+    if (num < 0) {
+      count++;
+    }
+  }
+  print("Total Negative Numbers = ${count}");
 }
