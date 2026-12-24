@@ -3,6 +3,8 @@ void main() {
   sumOddNumbers();
   findSecondLargest();
   removeDuplicates();
+  countOccurrences();
+  filterGreaterThanTen();
 }
 
 void countDivisibleByThree() {
@@ -56,4 +58,26 @@ void removeDuplicates() {
     }
   }
   print(uniqueNumbers);
+}
+
+void countOccurrences() {
+  List<int> numbers = [5, 2, 5, 8, 3, 5, 2];
+  int count = 0;
+  for (int num in numbers) {
+    if (num == 5) {
+      count++;
+    }
+  }
+  print("Number 5 Occurs ${count} Times");
+}
+
+void filterGreaterThanTen() {
+  List<int> numbers = [4, 15, 10, 23, 7, 18];
+  List<int> result = [];
+  for (int num in numbers) {
+    if (num > 10) {
+      result.add(num);
+    }
+  }
+  print(result);
 }
